@@ -1,0 +1,10 @@
+.container {
+  display: grid;
+  gap: 16px;
+}
+
+.chartItem h4 {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #666;
+}
